@@ -5,7 +5,7 @@ import { WEDDING } from '@/lib/wedding';
 
 export default function Venue() {
   return (
-    <section id="venue" className="venue-dark py-24 px-6 md:py-32">
+    <section id="venue" className="venue-section py-24 px-6 md:py-32">
       <svg className="venue-floral-bg l" aria-hidden="true">
         <use href="#floral-spray" />
       </svg>
@@ -21,14 +21,14 @@ export default function Venue() {
           transition={{ duration: 1.4 }}
           className="text-center mb-14"
         >
-          <p className="section-eyebrow-dark">La cérémonie</p>
+          <p className="section-eyebrow">La cérémonie</p>
           <h2
-            className="section-title-dark mt-6"
+            className="section-title mt-6"
             style={{ fontSize: 'clamp(28px, 4vw, 48px)' }}
           >
             Le lieu
           </h2>
-          <p className="section-sub-dark mt-3 text-lg">où tout commencera</p>
+          <p className="section-sub mt-3 text-lg">où tout commencera</p>
         </motion.div>
 
         <div className="grid md:grid-cols-2 gap-8 lg:gap-14 items-center">

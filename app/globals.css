@@ -431,27 +431,19 @@ textarea:focus {
   color: var(--gold-faint);
 }
 
-/* Venue dark variant (matches design — softer black with horizontal gold rule) */
-.venue-dark {
-  background: var(--ink);
-  color: var(--beige);
+/* Venue section, on the same beige as the hero */
+.venue-section {
+  background: var(--beige);
+  color: var(--ink);
   position: relative;
   overflow: hidden;
-}
-.venue-dark::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--gold-deep), transparent);
 }
 
 /* Large floral backdrops behind the venue card */
 .venue-floral-bg {
   position: absolute;
-  color: #2A211A;
+  color: var(--beige-deep);
+  --floral-center: var(--gold-line);
   width: 280px;
   height: 336px;
   opacity: 1;
@@ -463,11 +455,11 @@ textarea:focus {
 .venue-floral-bg.l { left: -80px; bottom: -40px; transform: scaleX(-1); }
 .venue-floral-bg.r { right: -80px; top: -40px; transform: rotate(180deg); }
 
-/* Cream venue card on dark background */
+/* Venue card, slightly lighter than the section */
 .venue-card {
   position: relative;
   z-index: 1;
-  background: var(--beige);
+  background: var(--beige-soft);
   border: 1px solid var(--gold-deep);
   color: var(--ink);
 }

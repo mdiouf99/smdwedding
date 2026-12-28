@@ -20,7 +20,7 @@ export default function FloralSprite() {
             <path d="M100 110 C 86 110 74 100 70 88 C 84 88 96 96 100 110 Z" />
             <path d="M100 110 C 114 110 126 100 130 88 C 116 88 104 96 100 110 Z" />
             <path d="M100 110 C 92 122 92 134 100 142 C 108 134 108 122 100 110 Z" />
-            <circle cx="100" cy="106" r="3.2" fill="#0F0D0B" />
+            <circle cx="100" cy="106" r="3.2" fill="var(--floral-center, #0F0D0B)" />
             <circle cx="44" cy="168" r="5" />
             <circle cx="154" cy="148" r="5" />
             <circle cx="50" cy="124" r="3.5" />
