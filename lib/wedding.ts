@@ -2,7 +2,7 @@ export const WEDDING = {
   // bride/groom: monogram initials; *Full: first names, in display order
   bride: 'J',
   brideFull: 'Jaraaf',
-  groom: 'B',
+  groom: 'MB',
   groomFull: 'Baba',
   hashtag: '#JaraafEtBaba',
   // Saturday 9 janvier 2027 — 17h Sénégal (UTC)

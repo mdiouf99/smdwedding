@@ -28,7 +28,7 @@ export default function Hero() {
           <span className="serif-italic text-gold mx-3 font-light" style={{ fontSize: '0.85em' }}>
             &amp;
           </span>
-          {WEDDING.groom.charAt(0)}
+          {WEDDING.groom}
         </div>
 
         <div className="gold-rule" />
