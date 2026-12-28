@@ -2,18 +2,29 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Palette taken from the couple's printed Save the Date: burgundy on warm paper.
+   The "gold" names are kept from the first design; on light sections they hold
+   the burgundy accent, and real gold is only used on burgundy backgrounds. */
 :root {
-  --beige: #F5EFE4;
-  --beige-deep: #EAE0CC;
-  --beige-soft: #FBF7EE;
-  --ink: #1A1714;
-  --ink-deep: #0F0D0B;
-  --ink-soft: #5C4A2E;
-  --gold: #B8935A;
-  --gold-light: #D4B675;
-  --gold-deep: #8A6A2E;
-  --gold-line: #E0CFA8;
-  --gold-faint: #C9B68A;
+  --beige: #E9DDD4;
+  --beige-deep: #DFD0C5;
+  --beige-soft: #F3ECE6;
+  --ink: #2D100D;
+  --ink-deep: #4A0410;
+  --ink-soft: #5E3530;
+  --gold: #5A040F;
+  --gold-light: #C19970;
+  --gold-deep: #550512;
+  --gold-line: #C9ADA5;
+  --gold-faint: #E3CDB6;
+}
+
+/* Burgundy sections: accents switch to the gold of the wedding rings */
+.dark-section,
+.site-footer {
+  --gold: #DDB98F;
+  --gold-light: #E8CDAA;
+  --gold-deep: #C19970;
 }
 
 html {
@@ -152,8 +163,8 @@ textarea:focus {
 }
 
 ::selection {
-  background-color: var(--gold-light);
-  color: var(--ink);
+  background-color: #5A040F;
+  color: #F3ECE6;
 }
 
 /* Envelope intro animation */
@@ -166,7 +177,7 @@ textarea:focus {
 .env-page {
   position: relative;
   z-index: 1;
-  background: #F5EFE4;
+  background: var(--beige);
   min-height: 100vh;
 }
 /* Dark veil with rectangular hole at envelope size — hole grows to fullscreen on emerge */
@@ -174,7 +185,7 @@ textarea:focus {
   position: fixed;
   inset: 0;
   z-index: 40;
-  background: radial-gradient(ellipse at center, #1A1714 0%, #0F0D0B 75%);
+  background: radial-gradient(ellipse at center, #5A040F 0%, #33020A 75%);
   pointer-events: none;
   clip-path: polygon(
     0% 0%, 100% 0%, 100% 100%, 0% 100%, 0% 0%,
@@ -225,17 +236,17 @@ textarea:focus {
 .env-body {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, #EAE0CC 0%, #D9CCAE 100%);
+  background: linear-gradient(180deg, #F0E8E1 0%, #DCCFC4 100%);
   box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.7),
-    inset 0 0 60px rgba(138, 106, 46, 0.08);
+    inset 0 0 60px rgba(90, 4, 15, 0.08);
 }
 .env-body::before {
   content: '';
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(135deg, transparent 49.7%, rgba(138, 106, 46, 0.2) 49.7%, rgba(138, 106, 46, 0.2) 50.2%, transparent 50.2%) top left / 50% 100% no-repeat,
-    linear-gradient(-135deg, transparent 49.7%, rgba(138, 106, 46, 0.2) 49.7%, rgba(138, 106, 46, 0.2) 50.2%, transparent 50.2%) top right / 50% 100% no-repeat;
+    linear-gradient(135deg, transparent 49.7%, rgba(90, 4, 15, 0.2) 49.7%, rgba(90, 4, 15, 0.2) 50.2%, transparent 50.2%) top left / 50% 100% no-repeat,
+    linear-gradient(-135deg, transparent 49.7%, rgba(90, 4, 15, 0.2) 49.7%, rgba(90, 4, 15, 0.2) 50.2%, transparent 50.2%) top right / 50% 100% no-repeat;
   opacity: 0.4;
 }
 .env-flap {
@@ -244,7 +255,7 @@ textarea:focus {
   left: 0;
   right: 0;
   height: 50%;
-  background: linear-gradient(180deg, #E0CFA8 0%, #C9B68A 100%);
+  background: linear-gradient(180deg, #E2D5CA 0%, #CFBDB0 100%);
   clip-path: polygon(0 0, 100% 0, 50% 100%);
   transform-origin: top center;
   transform: rotateX(0deg);
@@ -270,19 +281,17 @@ textarea:focus {
   top: 0;
   width: 50%;
   height: 100%;
-  background: radial-gradient(circle at 35% 30%, #D4B675 0%, #B8935A 50%, #8A6A2E 100%);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4),
-    inset -2px -2px 6px rgba(0, 0, 0, 0.25);
+  background: radial-gradient(circle at 35% 30%, #8A1526 0%, #5A040F 55%, #3D020A 100%) 0 0 / 200% 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
   transition: transform 0.7s cubic-bezier(.5, .1, .3, 1.2), opacity 0.7s;
 }
 .env-seal-l {
   left: 0;
-  clip-path: polygon(0 0, 100% 0, 70% 50%, 100% 100%, 0 100%);
   transform-origin: right center;
 }
 .env-seal-r {
   right: 0;
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 30% 50%);
+  background-position: 100% 0;
   transform-origin: left center;
 }
 .env-seal-letter {
@@ -292,7 +301,7 @@ textarea:focus {
   align-items: center;
   justify-content: center;
   font-family: var(--font-italiana), 'Italiana', serif;
-  color: #2a1d08;
+  color: #F0DCC4;
   font-size: 18px;
   letter-spacing: 0.04em;
   z-index: 1;
@@ -314,8 +323,8 @@ textarea:focus {
   width: 4px;
   height: 4px;
   border-radius: 50%;
-  background: #D4B675;
-  box-shadow: 0 0 8px #D4B675;
+  background: #DDB98F;
+  box-shadow: 0 0 8px #DDB98F;
   opacity: 0;
 }
 .env-chrome.cracking .env-spark {
@@ -553,7 +562,7 @@ textarea:focus {
   position: absolute;
   pointer-events: none;
   z-index: 0;
-  opacity: 0.85;
+  opacity: 1;
   width: 115px;
   height: auto;
   filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.15));
@@ -562,7 +571,7 @@ textarea:focus {
   .flower-corner { width: 170px; }
 }
 @media (min-width: 768px) {
-  .flower-corner { width: 230px; opacity: 0.9; }
+  .flower-corner { width: 230px; }
 }
 @media (min-width: 1280px) {
   .flower-corner { width: 300px; }

@@ -8,19 +8,19 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Beige / noir / doré palette
-        beige: '#F5EFE4',
-        'beige-deep': '#EAE0CC',
-        'beige-soft': '#FBF7EE',
-        ink: '#1A1714',
-        'ink-soft': '#5C4A2E',
-        gold: '#B8935A',
-        'gold-light': '#D4B675',
-        'gold-deep': '#8A6A2E',
-        'gold-line': '#E0CFA8',
+        // Values live in app/globals.css (:root)
+        beige: 'var(--beige)',
+        'beige-deep': 'var(--beige-deep)',
+        'beige-soft': 'var(--beige-soft)',
+        ink: 'var(--ink)',
+        'ink-soft': 'var(--ink-soft)',
+        gold: 'var(--gold)',
+        'gold-light': 'var(--gold-light)',
+        'gold-deep': 'var(--gold-deep)',
+        'gold-line': 'var(--gold-line)',
         // Legacy aliases kept so untouched components don't break
-        cream: '#F5EFE4',
-        dark: '#1A1714',
+        cream: 'var(--beige)',
+        dark: 'var(--ink)',
       },
       fontFamily: {
         display: ['var(--font-italiana)', 'Italiana', 'serif'],

@@ -2,7 +2,7 @@ import { WEDDING } from '@/lib/wedding';
 
 export default function Footer() {
   return (
-    <footer className="py-20 px-6 text-center" style={{ background: 'var(--ink-deep)' }}>
+    <footer className="site-footer py-20 px-6 text-center" style={{ background: 'var(--ink-deep)' }}>
       <div className="max-w-3xl mx-auto">
         <svg className="classic-footer-floral" aria-hidden="true">
           <use href="#floral-divider" />
