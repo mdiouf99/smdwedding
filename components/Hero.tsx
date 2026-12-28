@@ -41,7 +41,7 @@ export default function Hero() {
           <br />
           que nous vous convions à célébrer
           <br />
-          notre union
+          notre nikkah
         </p>
 
         <div
