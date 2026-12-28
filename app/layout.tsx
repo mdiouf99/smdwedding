@@ -20,8 +20,8 @@ const italiana = Italiana({
 });
 
 export const metadata: Metadata = {
-  title: 'S.M.D. & C.A.C. — 6 juin 2026',
-  description: "S.M.D. & C.A.C. — Notre mariage le 6 juin 2026 à Sacré Cœur 3, Dakar, Sénégal.",
+  title: 'Jaraaf & Baba — 9 janvier 2027',
+  description: "Jaraaf & Baba — Notre mariage le 9 janvier 2027 à la Mosquée de la Zac, Thiès, Sénégal.",
 };
 
 export default function RootLayout({

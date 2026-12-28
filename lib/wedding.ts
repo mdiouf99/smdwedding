@@ -1,37 +1,37 @@
 export const WEDDING = {
-  // Initials only (per couple's preference)
-  bride: 'M',
-  brideFull: 'S.M.D.',
-  groom: 'A',
-  groomFull: 'C.A.C.',
-  hashtag: '#SMDetCAC',
-  // Saturday 6 juin 2026 — 16h Sénégal (UTC)
-  date: new Date('2026-06-06T16:00:00Z'),
-  dateLabel: 'Samedi 6 Juin 2026',
-  dateRoman: '06 · VI · MMXXVI',
-  dateRow: { day: '06', month: 'JUIN', year: '2026' },
-  timeLabel: '19 h 00',
+  // bride/groom: monogram initials; *Full: first names, in display order
+  bride: 'J',
+  brideFull: 'Jaraaf',
+  groom: 'B',
+  groomFull: 'Baba',
+  hashtag: '#JaraafEtBaba',
+  // Saturday 9 janvier 2027 — 17h Sénégal (UTC)
+  date: new Date('2027-01-09T17:00:00Z'),
+  dateLabel: 'Samedi 9 Janvier 2027',
+  dateRoman: '09 · I · MMXXVII',
+  dateRow: { day: '09', month: 'JANVIER', year: '2027' },
+  timeLabel: '17 h 00',
   receptionLabel: '19 h 00',
-  venue: 'Sacré Cœur 3',
+  venue: 'Mosquée de la Zac',
   venueAddressLines: [
-    'Sacré Cœur 3',
-    'Dakar',
+    'Mosquée de la Zac',
+    'Thiès',
     'Sénégal',
   ],
-  venueCity: 'Dakar, Sénégal',
+  venueCity: 'Thiès, Sénégal',
   rsvpDeadline: '1er mai 2026',
-  venueCoords: { lat: 14.720742, lng: -17.466423 },
+  venueCoords: { lat: 14.829501, lng: -16.922029 },
   mapsLink:
-    'https://www.google.com/maps/dir/?api=1&destination=14.720742,-17.466423',
+    'https://www.google.com/maps/dir/?api=1&destination=14.829501,-16.922029',
   mapsEmbed:
-    'https://www.google.com/maps?q=14.720742,-17.466423&z=17&output=embed',
+    'https://www.google.com/maps?q=14.829501,-16.922029&z=17&output=embed',
 };
 
 export const SCHEDULE = [
   {
     time: '16:00',
     title: 'Cérémonie',
-    place: 'Sacré Cœur 3, Dakar',
+    place: 'Mosquée de la Zac, Thiès',
     description: 'L’échange des vœux et la signature des registres.',
     icon: 'rings',
   },
