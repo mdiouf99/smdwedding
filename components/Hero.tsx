@@ -84,7 +84,7 @@ export default function Hero() {
         </div>
 
         <a
-          href="#countdown"
+          href="#verset"
           className="mt-12 inline-flex flex-col items-center text-gold"
           aria-label="Faire défiler"
         >
