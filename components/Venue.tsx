@@ -95,6 +95,31 @@ export default function Venue() {
             />
           </motion.div>
         </div>
+
+        <motion.div
+          id="contact"
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 1.2 }}
+          className="relative z-[1] text-center mt-16 md:mt-20"
+        >
+          <p className="section-eyebrow">Contact</p>
+          <p className="section-sub mt-4">Pour tout renseignement</p>
+          <a
+            href={`tel:${WEDDING.contactPhone.replace(/\s/g, '')}`}
+            className="inline-block mt-3 py-2 text-ink hover:text-gold-deep transition whitespace-nowrap"
+            style={{
+              fontFamily: 'var(--font-cormorant), serif',
+              fontVariantNumeric: 'lining-nums',
+              fontWeight: 500,
+              fontSize: 'clamp(24px, 3vw, 32px)',
+              letterSpacing: '0.06em',
+            }}
+          >
+            {WEDDING.contactPhone}
+          </a>
+        </motion.div>
       </div>
     </section>
   );

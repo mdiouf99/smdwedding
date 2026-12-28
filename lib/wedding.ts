@@ -20,6 +20,7 @@ export const WEDDING = {
   ],
   venueCity: 'Thiès, Sénégal',
   rsvpDeadline: '1er mai 2026',
+  contactPhone: '+221 78 477 89 36',
   venueCoords: { lat: 14.829501, lng: -16.922029 },
   mapsLink:
     'https://www.google.com/maps/dir/?api=1&destination=14.829501,-16.922029',
